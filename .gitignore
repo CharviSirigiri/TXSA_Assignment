@@ -15,5 +15,5 @@ desktop.ini
 # Working files kept locally only: editable report, forms, audit, reference checks
 2_OTHER_FILES/
 
-# Duplicate of 1_TO_SUBMIT/Code/PartB/data/SMSSpamCollection.tsv, kept locally only for the Moodle upload
+# Duplicate of Assignment/Code/PartB/data/SMSSpamCollection.tsv, kept locally only for the Moodle upload
 Dataset/

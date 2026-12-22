@@ -8,8 +8,6 @@ The project has two parts:
 - **Part A: text pre-processing.** Tokenisation, stop word and punctuation filtering, stemming, part-of-speech tagging, parse trees and bigram language models, using `re`, NLTK, spaCy and TextBlob on three small text files. Each member also implements and evaluates an alternative tokeniser (Q5).
 - **Part B: supervised text classification.** Detecting spam in the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,574 messages, 13.4% spam) with three tuned linear classifiers, one per member.
 
-The full write-up is in [`1_TO_SUBMIT/TXSA_Group_Report.pdf`](1_TO_SUBMIT/TXSA_Group_Report.pdf).
-
 ## Results at a glance
 
 Held-out test set: 1,012 messages, 118 spam. Spam is the positive class.
@@ -33,8 +31,7 @@ The SVM was selected on cross-validation F1, chosen before the test set was used
 ## Repository layout
 
 ```
-1_TO_SUBMIT/                               report PDF, dataset and notebooks
-  TXSA_Group_Report.pdf
+Assignment/
   Dataset/                                 dataset and its link (local only)
   Code/
     PartA/
@@ -63,7 +60,7 @@ requirements.txt
    pip install -r requirements.txt
    python -m spacy download en_core_web_sm
    ```
-2. Open Jupyter or VS Code in `1_TO_SUBMIT/Code/PartA` or `1_TO_SUBMIT/Code/PartB` and run each notebook from top to bottom. NLTK data downloads on first run.
+2. Open Jupyter or VS Code in `Assignment/Code/PartA` or `Assignment/Code/PartB` and run each notebook from top to bottom. NLTK data downloads on first run.
 3. In Part B, run Notebook 1 first: it writes `outputs/train.csv` and `outputs/test.csv`. Then run 2, 3 and 4 in any order, then 5, which loads the saved models.
 4. Keep the folder structure: Kritikaa's Q5 notebook reads `../PartB/data/SMSSpamCollection.tsv`.
 
