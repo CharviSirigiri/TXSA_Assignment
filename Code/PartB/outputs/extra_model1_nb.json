@@ -1,0 +1,78 @@
+{
+  "member": "Charvi",
+  "model": "Multinomial NB",
+  "q5_tokeniser": "Gensim simple_preprocess",
+  "variants": [
+    {
+      "variant": "Multinomial NB",
+      "best_alpha": 0.05,
+      "cv_f1": 0.9303,
+      "cv_std": 0.0279,
+      "test_precision": 0.9646,
+      "test_recall": 0.9237,
+      "test_f1": 0.9437,
+      "test_mcc": 0.9368,
+      "fp": 4,
+      "fn": 9
+    },
+    {
+      "variant": "Complement NB",
+      "best_alpha": 1.0,
+      "cv_f1": 0.8973,
+      "cv_std": 0.0307,
+      "test_precision": 0.9391,
+      "test_recall": 0.9153,
+      "test_f1": 0.927,
+      "test_mcc": 0.9176,
+      "fp": 7,
+      "fn": 10
+    },
+    {
+      "variant": "Bernoulli NB",
+      "best_alpha": 0.01,
+      "cv_f1": 0.9425,
+      "cv_std": 0.023,
+      "test_precision": 0.9907,
+      "test_recall": 0.8983,
+      "test_f1": 0.9422,
+      "test_mcc": 0.9364,
+      "fp": 1,
+      "fn": 12
+    }
+  ],
+  "tokeniser_rows": [
+    {
+      "role": "main",
+      "setting": "Main pipeline (NLTK + stop words + Porter), cleaned text",
+      "tuned_value": "alpha = 0.05",
+      "cv_f1": 0.9302704139448184,
+      "cv_std": 0.027903662312199245,
+      "test_f1": 0.9437229437229437,
+      "test_mcc": 0.9367559907374666,
+      "fp": 4,
+      "fn": 9
+    },
+    {
+      "role": "nltk",
+      "setting": "NLTK word_tokenize (group choice), light text",
+      "tuned_value": "alpha = 0.05",
+      "cv_f1": 0.9493138535761487,
+      "cv_std": 0.019627747658072535,
+      "test_f1": 0.9649122807017544,
+      "test_mcc": 0.9612156420603788,
+      "fp": 0,
+      "fn": 8
+    },
+    {
+      "role": "q5",
+      "setting": "Gensim simple_preprocess (my Q5), light text",
+      "tuned_value": "alpha = 0.05",
+      "cv_f1": 0.9482922266528824,
+      "cv_std": 0.016747868115585155,
+      "test_f1": 0.9519650655021834,
+      "test_mcc": 0.9464055864767085,
+      "fp": 2,
+      "fn": 9
+    }
+  ]
+}

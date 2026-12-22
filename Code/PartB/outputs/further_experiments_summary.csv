@@ -1,0 +1,10 @@
+member,setting,cv_f1,cv_std,test_f1,test_mcc,fp,fn
+Charvi,tuned Multinomial NB,0.9303,0.0279,0.9437,0.9368,4,9
+Charvi,Bernoulli NB (best variant by CV),0.9425,0.023,0.9422,0.9364,1,12
+Charvi,"Gensim simple_preprocess (my Q5), light text",0.9483,0.0167,0.952,0.9464,2,9
+Sama,tuned Logistic Regression,0.9462,0.0182,0.9655,0.9612,2,6
+Sama,threshold 0.495 chosen by CV,,,0.9655,0.9612,2,6
+Sama,"BPE subwords, vocabulary 4000 (my Q5), light text",0.9541,0.0153,0.9655,0.9612,2,6
+Kritikaa,tuned Linear SVM,0.9499,0.0193,0.9655,0.9612,2,6
+Kritikaa,"Character n-grams, old text (all digits masked) (Section 7.1)",0.9543,0.0173,0.9658,0.9614,3,5
+Kritikaa,"TweetTokenizer (my Q5), light text",0.9499,0.01,0.961,0.9563,2,7

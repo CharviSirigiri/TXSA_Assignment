@@ -1,0 +1,19 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Office lock files and OS files
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# University forms (templates and personal details, not project work)
+Forms/
+
+# Duplicate of Code/PartB/data/SMSSpamCollection.tsv, kept locally only for the Moodle upload
+Dataset/

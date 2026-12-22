@@ -1,0 +1,49 @@
+{
+  "model": "Multinomial Naive Bayes",
+  "owner": "Charvi",
+  "search": "GridSearchCV",
+  "baseline": {
+    "accuracy": 0.9752964426877471,
+    "precision": 1.0,
+    "recall": 0.788135593220339,
+    "f1": 0.8815165876777251,
+    "mcc": 0.875611535305806,
+    "roc_auc": 0.9855154893262048,
+    "pr_auc": 0.9690270007042268,
+    "false_positive_rate": 0.0,
+    "tn": 894,
+    "fp": 0,
+    "fn": 25,
+    "tp": 93
+  },
+  "tuned": {
+    "accuracy": 0.9871541501976284,
+    "precision": 0.9646017699115044,
+    "recall": 0.923728813559322,
+    "f1": 0.9437229437229437,
+    "mcc": 0.9367559907374666,
+    "roc_auc": 0.9893830811815113,
+    "pr_auc": 0.9804387342581541,
+    "false_positive_rate": 0.0044742729306487695,
+    "tn": 890,
+    "fp": 4,
+    "fn": 9,
+    "tp": 109
+  },
+  "baseline_cv_f1": 0.8388594009116108,
+  "best_cv_f1": 0.9302704139448184,
+  "best_params": {
+    "clf__alpha": "0.05",
+    "clf__fit_prior": "True",
+    "tfidf__min_df": "1",
+    "tfidf__ngram_range": "(1, 2)",
+    "tfidf__sublinear_tf": "False"
+  },
+  "overfit_check": {
+    "mean_train_f1": 0.999734395750332,
+    "mean_val_f1": 0.9302704139448184,
+    "std_val_f1": 0.027903662312199245
+  },
+  "n_candidates": 96,
+  "search_time_s": 10.425489399996877
+}

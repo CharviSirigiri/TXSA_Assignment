@@ -1,0 +1,50 @@
+{
+  "model": "Linear SVM",
+  "owner": "Kritikaa",
+  "search": "RandomizedSearchCV",
+  "baseline": {
+    "accuracy": 0.9901185770750988,
+    "precision": 1.0,
+    "recall": 0.9152542372881356,
+    "f1": 0.9557522123893806,
+    "mcc": 0.9513830687545497,
+    "roc_auc": 0.9920278314943314,
+    "pr_auc": 0.977698900388836,
+    "false_positive_rate": 0.0,
+    "tn": 894,
+    "fp": 0,
+    "fn": 10,
+    "tp": 108
+  },
+  "tuned": {
+    "accuracy": 0.9920948616600791,
+    "precision": 0.9824561403508771,
+    "recall": 0.9491525423728814,
+    "f1": 0.9655172413793104,
+    "mcc": 0.9612367169090149,
+    "roc_auc": 0.9908523869108558,
+    "pr_auc": 0.9778212533484519,
+    "false_positive_rate": 0.0022371364653243847,
+    "tn": 892,
+    "fp": 2,
+    "fn": 6,
+    "tp": 112
+  },
+  "baseline_cv_f1": 0.9352147681277053,
+  "best_cv_f1": 0.9499362430195681,
+  "best_params": {
+    "clf__C": "25.1278",
+    "clf__class_weight": "balanced",
+    "clf__loss": "squared_hinge",
+    "tfidf__min_df": "1",
+    "tfidf__ngram_range": "(1, 2)",
+    "tfidf__sublinear_tf": "False"
+  },
+  "overfit_check": {
+    "mean_train_f1": 1.0,
+    "mean_val_f1": 0.9499362430195681,
+    "std_val_f1": 0.019262310288078906
+  },
+  "n_candidates": 60,
+  "search_time_s": 13.627761199997622
+}

@@ -1,0 +1,15 @@
+# Versions used to produce the saved notebook outputs. Python 3.12.10 (same version for all notebooks).
+# After installing: python -m spacy download en_core_web_sm   (model version 3.8.0)
+nltk==3.10.4
+spacy==3.8.18
+textblob==0.20.1
+gensim==4.4.0
+tokenizers==0.23.3
+scikit-learn==1.9.1
+scipy==1.18.1
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+jupyter==1.1.1

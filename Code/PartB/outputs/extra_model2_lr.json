@@ -1,0 +1,94 @@
+{
+  "member": "Sama",
+  "model": "Logistic Regression",
+  "q5_tokeniser": "BPE subwords",
+  "thresholds": [
+    {
+      "rule": "default 0.5",
+      "threshold": 0.5,
+      "precision": 0.9824561403508771,
+      "recall": 0.9491525423728814,
+      "f1": 0.9655172413793104,
+      "mcc": 0.9612367169090149,
+      "fp": 2,
+      "fn": 6
+    },
+    {
+      "rule": "CV: maximise F1",
+      "threshold": 0.495,
+      "precision": 0.9824561403508771,
+      "recall": 0.9491525423728814,
+      "f1": 0.9655172413793104,
+      "mcc": 0.9612367169090149,
+      "fp": 2,
+      "fn": 6
+    },
+    {
+      "rule": "CV: minimise cost (FP = 5 x FN)",
+      "threshold": 0.828,
+      "precision": 1.0,
+      "recall": 0.9067796610169492,
+      "f1": 0.9511111111111111,
+      "mcc": 0.9464449428139331,
+      "fp": 0,
+      "fn": 11
+    }
+  ],
+  "tokeniser_rows": [
+    {
+      "role": "main",
+      "setting": "Main pipeline (NLTK + stop words + Porter), cleaned text",
+      "tuned_value": "C = 100",
+      "cv_f1": 0.9461984695161323,
+      "cv_std": 0.018178858871208747,
+      "test_f1": 0.9655172413793104,
+      "test_mcc": 0.9612367169090149,
+      "fp": 2,
+      "fn": 6
+    },
+    {
+      "role": "nltk",
+      "setting": "NLTK word_tokenize (group choice), light text",
+      "tuned_value": "C = 10",
+      "cv_f1": 0.9466711038814173,
+      "cv_std": 0.018252478749753973,
+      "test_f1": 0.9613733905579399,
+      "test_mcc": 0.9564504568664629,
+      "fp": 3,
+      "fn": 6
+    },
+    {
+      "role": "q5",
+      "setting": "BPE subwords, vocabulary 1000 (my Q5), light text",
+      "tuned_value": "C = 1",
+      "cv_f1": 0.9524493003602761,
+      "cv_std": 0.004422114847850029,
+      "test_f1": 0.9539748953974896,
+      "test_mcc": 0.9479095447544726,
+      "fp": 7,
+      "fn": 4
+    },
+    {
+      "role": "q5",
+      "setting": "BPE subwords, vocabulary 2000 (my Q5), light text",
+      "tuned_value": "C = 1",
+      "cv_f1": 0.9509414207917907,
+      "cv_std": 0.013711506116960422,
+      "test_f1": 0.9699570815450643,
+      "test_mcc": 0.9661516602095067,
+      "fp": 2,
+      "fn": 5
+    },
+    {
+      "role": "q5",
+      "setting": "BPE subwords, vocabulary 4000 (my Q5), light text",
+      "tuned_value": "C = 1",
+      "cv_f1": 0.9541196972153265,
+      "cv_std": 0.015260838653517954,
+      "test_f1": 0.9655172413793104,
+      "test_mcc": 0.9612367169090149,
+      "fp": 2,
+      "fn": 6
+    }
+  ]
+}
