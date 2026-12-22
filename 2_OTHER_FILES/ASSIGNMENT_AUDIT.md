@@ -113,7 +113,7 @@ Credit (4) is "Clear, complete yet **very basic explanation** is provided but br
 |---|---|---|
 | Report as PDF | Exists, but contains placeholders and draft notes | **Critical** |
 | `.ipynb` files with comments and clear output | Ready, apart from draft notes and TP numbers | **Critical** |
-| Part B dataset | Ready: `Code/PartB/data/SMSSpamCollection.tsv` | - |
+| Part B dataset | Ready: `1_TO_SUBMIT/Code/PartB/data/SMSSpamCollection.tsv` | - |
 | Completed cover | Names and TP numbers missing | **Critical** |
 | Signed workload matrix | Empty. The supplied form has sample percentages in it; replace them | **Critical** |
 

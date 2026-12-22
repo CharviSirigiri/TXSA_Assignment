@@ -8,7 +8,7 @@ The project has two parts:
 - **Part A: text pre-processing.** Tokenisation, stop word and punctuation filtering, stemming, part-of-speech tagging, parse trees and bigram language models, using `re`, NLTK, spaCy and TextBlob on three small text files. Each member also implements and evaluates an alternative tokeniser (Q5).
 - **Part B: supervised text classification.** Detecting spam in the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,574 messages, 13.4% spam) with three tuned linear classifiers, one per member.
 
-The full write-up is in [`Report/TXSA_Group_Report.pdf`](Report/TXSA_Group_Report.pdf).
+The full write-up is in [`1_TO_SUBMIT/TXSA_Group_Report.pdf`](1_TO_SUBMIT/TXSA_Group_Report.pdf).
 
 ## Results at a glance
 
@@ -33,26 +33,31 @@ The SVM was selected on cross-validation F1, chosen before the test set was used
 ## Repository layout
 
 ```
-Code/
-  PartA/
-    TXSA_PartA_Group.ipynb                 Q1-Q4 (group)
-    TXSA_Q5_Charvi_Gensim.ipynb            Q5: Gensim simple_preprocess
-    TXSA_Q5_Sama_BPE_Subword.ipynb         Q5: Byte-Pair Encoding
-    TXSA_Q5_Kritikaa_TweetTokenizer.ipynb  Q5: NLTK TweetTokenizer
-    data/                                  Data_1.txt, Data_2.txt, Data_3.txt
-    figures/                               parse trees
-  PartB/
-    PartB_1_EDA_and_Preparation.ipynb      Q1: EDA, cleaning, split (group)
-    PartB_2_Model1_NaiveBayes_Charvi.ipynb
-    PartB_3_Model2_LogisticRegression_Sama.ipynb
-    PartB_4_Model3_LinearSVM_Kritikaa.ipynb
-    PartB_5_Model_Comparison.ipynb         Q2.3, Q4: comparison (group)
-    data/SMSSpamCollection.tsv
-    figures/                               plots used in the report
-    outputs/                               split, saved models, result files
-Report/                                    report (PDF and DOCX), screenshots
-Supporting/                                reference checks
-ASSIGNMENT_AUDIT.md                        audit against the brief, and what is left to do
+1_TO_SUBMIT/                               report PDF, dataset and notebooks
+  TXSA_Group_Report.pdf
+  Dataset/                                 dataset and its link (local only)
+  Code/
+    PartA/
+      TXSA_PartA_Group.ipynb                 Q1-Q4 (group)
+      TXSA_Q5_Charvi_Gensim.ipynb            Q5: Gensim simple_preprocess
+      TXSA_Q5_Sama_BPE_Subword.ipynb         Q5: Byte-Pair Encoding
+      TXSA_Q5_Kritikaa_TweetTokenizer.ipynb  Q5: NLTK TweetTokenizer
+      data/                                  Data_1.txt, Data_2.txt, Data_3.txt
+      figures/                               parse trees
+    PartB/
+      PartB_1_EDA_and_Preparation.ipynb      Q1: EDA, cleaning, split (group)
+      PartB_2_Model1_NaiveBayes_Charvi.ipynb
+      PartB_3_Model2_LogisticRegression_Sama.ipynb
+      PartB_4_Model3_LinearSVM_Kritikaa.ipynb
+      PartB_5_Model_Comparison.ipynb         Q2.3, Q4: comparison (group)
+      data/SMSSpamCollection.tsv
+      figures/                               plots used in the report
+      outputs/                               split, saved models, result files
+2_OTHER_FILES/                             not submitted
+  Report/                                  editable report (DOCX), screenshots
+  Supporting/                              reference checks
+  Forms/                                   cover, marking scheme, workload matrix (local only)
+  ASSIGNMENT_AUDIT.md                      audit against the brief, and what is left to do
 requirements.txt
 ```
 
@@ -63,7 +68,7 @@ requirements.txt
    pip install -r requirements.txt
    python -m spacy download en_core_web_sm
    ```
-2. Open Jupyter or VS Code in `Code/PartA` or `Code/PartB` and run each notebook from top to bottom. NLTK data downloads on first run.
+2. Open Jupyter or VS Code in `1_TO_SUBMIT/Code/PartA` or `1_TO_SUBMIT/Code/PartB` and run each notebook from top to bottom. NLTK data downloads on first run.
 3. In Part B, run Notebook 1 first: it writes `outputs/train.csv` and `outputs/test.csv`. Then run 2, 3 and 4 in any order, then 5, which loads the saved models.
 4. Keep the folder structure: Kritikaa's Q5 notebook reads `../PartB/data/SMSSpamCollection.tsv`.
 
@@ -75,12 +80,12 @@ SMS Spam Collection v.1, Almeida, T. A., Gómez Hidalgo, J. M., & Yamakami, A. (
 
 ## Before submitting to Moodle (group checklist)
 
-Upload the report PDF, the `.ipynb` files and the Part B dataset (`Dataset/SMSSpamCollection.tsv` in the local submission folder).
+Upload the report PDF, the `.ipynb` files and the Part B dataset (`Dataset/SMSSpamCollection.tsv`), all in `1_TO_SUBMIT`. The `data`, `figures` and `outputs` folders are only there so the notebooks run.
 
 - [ ] **Each member rewrites their own sections in their own words.** Report sections 6.1 to 6.3, 8.1.1 to 8.1.3 and the member paragraphs of 10.4, and the matching notebook cells, are marked "DRAFT for ...". Rewrite them, make sure you can explain every line of your notebook, then delete the DRAFT note.
-- [ ] Work through the Critical items in [`ASSIGNMENT_AUDIT.md`](ASSIGNMENT_AUDIT.md).
+- [ ] Work through the Critical items in [`ASSIGNMENT_AUDIT.md`](2_OTHER_FILES/ASSIGNMENT_AUDIT.md).
 - [ ] Fill in TP numbers, intake code and lecturer name on page 2 of the report, in headings 6.1 to 6.3, at the top of each Q5 notebook and in Appendix A.
 - [ ] Fill in the group assignment cover with your names and TP numbers.
 - [ ] Complete and sign the workload matrix (Appendix A and the form).
-- [ ] Open the DOCX in Word, click **Yes** to update fields (table of contents), then export the PDF again. Put the filled-in cover as page 1.
+- [ ] Open the DOCX in Word, click **Yes** to update fields (table of contents), then export the PDF again to `1_TO_SUBMIT`. Put the filled-in cover as page 1.
 - [ ] Word count: the body text is about 5,100 words including headings and draft notes, plus about 1,000 words in tables (references, captions and table of contents excluded). The brief says 5,000, so check with your lecturer whether tables count.
