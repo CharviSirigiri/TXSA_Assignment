@@ -33,4 +33,4 @@ All 29 references were checked on 16 November 2026. "Checked online" means the a
 | Sennrich, Haddow & Birch (2016) | ACL Anthology P16-1162 | BPE |
 | Webster & Kit (1992) | Part A | Tokenisation |
 
-**Two details to double-check if you have library access:** the volume/issue of Delany et al. (2012) (39(10), 9899–9908) and of Roy et al. (2020) (volume 102) were taken from the publisher's citation format, because the publisher pages could not be opened from the checking environment; the titles, authors, years and pages were confirmed.
+**Two details to double-check if you have library access:** the volume/issue of Delany et al. (2012) (39(10), 9899–9908) and of Roy et al. (2020) (volume 102) were taken from the publisher's citation format, because the publisher pages could not be opened from the checking environment; the titles, authors, years and pages were confirmed. **Update, 22 December 2026:** the Delany et al. volume, issue and pages were confirmed from a CORE record, and both DOIs lead to the publisher.
