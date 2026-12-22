@@ -32,6 +32,7 @@ The SVM was selected on cross-validation F1, chosen before the test set was used
 
 ```
 Assignment/
+  TXSA_Group_Report.docx                   group report (draft)
   Dataset/                                 dataset and its link (local only)
   Code/
     PartA/
