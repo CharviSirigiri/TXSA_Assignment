@@ -26,7 +26,7 @@ Audit date: 22 December 2026. Group: Charvi, Sama, Kritikaa.
 
 **The seven most important actions**
 
-1. **Critical:** Confirm the deadline today. Your report says **21 December 2026**, which has already passed. The cover in the brief you uploaded says **25 December 2026**. Late work gets zero.
+1. **Critical:** Submit by **25 December 2026** (confirmed by Charvi). Late work gets zero. The Word report now shows this date, but the **PDF still says 21 December** on its cover and page 2, so replace the cover and export the PDF again.
 2. **Critical:** Each member rewrites their own sections. The report has 9 "DRAFT for ..." notes and the notebooks have 15.
 3. **Critical:** Fill in TP numbers, intake code, lecturer, cover, and the signed workload matrix.
 4. **Critical:** Ask the lecturer which vocabulary size (V) to use in Part A Q4.2. The answer changes your final number.
@@ -65,7 +65,7 @@ Credit (4) is "Clear, complete yet **very basic explanation** is provided but br
 
 | Issue | What to do | Priority |
 |---|---|---|
-| Hand-in date: your report's cover and page 2 say **21 December**; the supplied brief's cover says **25 December** | Check Moodle or email the lecturer today, then correct the report | **Critical** |
+| Hand-in date: the report PDF's cover and page 2 say **21 December**; the supplied brief's cover says **25 December** | Settled: it is 25 December. Use the supplied cover with that date and export the PDF again | **Critical** |
 | Part B weights differ: the marking sheet gives Q2 = 16 and Q4 = 10, but the rubric beside it says 14% and 12% | Nothing to fix. Treat Q4 (discussion) as worth at least 10 | Optional |
 | Brief says 5,000 words but not whether tables, captions or code count | Ask the lecturer in the same email | **High** |
 
@@ -376,7 +376,7 @@ The sample uses IMDB film reviews (50,000, balanced) with Naive Bayes, an MLP, L
 
 | Gap | Type | Priority |
 |---|---|---|
-| Hand-in date conflict | Submission | **Critical** |
+| Old hand-in date (21 December) still in the report PDF | Submission | **Critical** |
 | 9 draft notes in the report, 15 in the notebooks | Individual work | **Critical** |
 | TP numbers (page 2, headings 6.1 to 6.3, Q5 notebooks, Appendix A), intake code, lecturer | Submission | **Critical** |
 | Workload matrix not filled in or signed | Submission | **Critical** |
@@ -403,7 +403,7 @@ Each of these is a statement in the report that a careful marker could challenge
 
 | # | Where | What the report says | Problem | Suggested fix | Priority |
 |---|---|---|---|---|---|
-| 1 | Cover, page 2 | Hand-in date 21 December | The supplied brief says 25 December | Confirm, then correct | **Critical** |
+| 1 | PDF cover, page 2 | Hand-in date 21 December | The deadline is 25 December | Corrected in the Word file. Replace the cover and export the PDF again | **Critical** |
 | 2 | 10.3 | The gain over the benchmark "comes from pre-processing and tuning" | Your own test shows stop word removal and stemming gave no clear gain. The other steps, such as masking numbers, were never tested separately | Say that tuning helped (you have before and after scores), and that the effect of masking was not tested on its own | **High** |
 | 3 | 7.1.3 | Almeida et al. (2013) "found a linear SVM best" | Your table in 10.3 shows their Logistic Regression with a **higher MCC** (0.899 against 0.893). The SVM is best on accuracy and blocks far less ham | "The SVM had the best accuracy and blocked very little ham, while Logistic Regression had a slightly higher MCC" | **High** |
 | 4 | 4.2 | Statistical taggers "use context" | True in design, but in cell [18] NLTK and TextBlob tag *book* as a noun in "I want to book a room". Re-checked here: it is also wrong in "He will book the flight" | Add this example and explain that context helps but does not guarantee the right tag | **High** |
@@ -650,13 +650,13 @@ For the "+1 for an unknown word" version, use `V = len(vocabulary) + 1`, which g
 
 ## 15. Prioritised Action Plan
 
-This assumes the 25 December date is confirmed. **If the real deadline was 21 December, contact the lecturer immediately and ask about Extenuating Circumstances before doing anything else.**
+The deadline is **25 December 2026**. The plan aims to submit on the 24th, which leaves a day for problems.
 
 ### Today (22 December)
 
 | # | Action | Who | Priority |
 |---|---|---|---|
-| 1 | Confirm the deadline, the method for V, and what counts in the word limit (one email) | Charvi | **Critical** |
+| 1 | Ask the lecturer about the method for V and what counts in the word limit (one email) | Charvi | **Critical** |
 | 2 | Start rewriting your own Q5 and model sections | Everyone | **Critical** |
 | 3 | Collect TP numbers, intake code, lecturer name and contribution percentages | Everyone | **Critical** |
 
@@ -687,7 +687,9 @@ If time runs short, drop all Medium and Optional items first.
 ## 16. Final Submission Checklist
 
 **Submission details**
-- [ ] Deadline confirmed with Moodle or the lecturer, and corrected on the cover and page 2
+- [x] Deadline confirmed: 25 December 2026
+- [x] Hand-in date corrected in the Word report
+- [ ] New cover (25 December) used and PDF exported again
 - [ ] Names and TP numbers on the cover, page 2, headings 6.1 to 6.3, Q5 notebooks and Appendix A
 - [ ] Intake code and lecturer name filled in
 - [ ] Workload matrix filled in with real percentages and signed by all three members
