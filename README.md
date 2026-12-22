@@ -53,11 +53,6 @@ The SVM was selected on cross-validation F1, chosen before the test set was used
       data/SMSSpamCollection.tsv
       figures/                               plots used in the report
       outputs/                               split, saved models, result files
-2_OTHER_FILES/                             not submitted
-  Report/                                  editable report (DOCX), screenshots
-  Supporting/                              reference checks
-  Forms/                                   cover, marking scheme, workload matrix (local only)
-  ASSIGNMENT_AUDIT.md                      audit against the brief, and what is left to do
 requirements.txt
 ```
 
@@ -77,15 +72,3 @@ Every notebook is saved with its outputs, and the results are reproducible with 
 ## Data
 
 SMS Spam Collection v.1, Almeida, T. A., Gómez Hidalgo, J. M., & Yamakami, A. (2011), from the UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Part A uses the three text files supplied with the assignment brief.
-
-## Before submitting to Moodle (group checklist)
-
-Upload the report PDF, the `.ipynb` files and the Part B dataset (`Dataset/SMSSpamCollection.tsv`), all in `1_TO_SUBMIT`. The `data`, `figures` and `outputs` folders are only there so the notebooks run.
-
-- [ ] **Each member rewrites their own sections in their own words.** Report sections 6.1 to 6.3, 8.1.1 to 8.1.3 and the member paragraphs of 10.4, and the matching notebook cells, are marked "DRAFT for ...". Rewrite them, make sure you can explain every line of your notebook, then delete the DRAFT note.
-- [ ] Work through the Critical items in [`ASSIGNMENT_AUDIT.md`](2_OTHER_FILES/ASSIGNMENT_AUDIT.md).
-- [ ] Fill in TP numbers, intake code and lecturer name on page 2 of the report, in headings 6.1 to 6.3, at the top of each Q5 notebook and in Appendix A.
-- [ ] Fill in the group assignment cover with your names and TP numbers.
-- [ ] Complete and sign the workload matrix (Appendix A and the form).
-- [ ] Open the DOCX in Word, click **Yes** to update fields (table of contents), then export the PDF again to `1_TO_SUBMIT`. Put the filled-in cover as page 1.
-- [ ] Word count: the body text is about 5,100 words including headings and draft notes, plus about 1,000 words in tables (references, captions and table of contents excluded). The brief says 5,000, so check with your lecturer whether tables count.
