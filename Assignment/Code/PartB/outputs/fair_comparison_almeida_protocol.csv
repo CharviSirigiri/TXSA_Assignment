@@ -1,7 +1,4 @@
-study,model,accuracy %,spam caught %,ham blocked %,MCC
-Almeida et al. (2013),Linear SVM,97.64,83.1,0.18,0.893
-Almeida et al. (2013),Logistic Regression,97.59,95.48,2.09,0.899
-Almeida et al. (2013),Multinomial NB (TF),93.74,52.06,0.0,0.697
-"This work, same protocol",Multinomial NB (Charvi),98.41,92.53,0.71,0.929
-"This work, same protocol",Logistic Regression (Sama),98.62,91.16,0.27,0.938
-"This work, same protocol",Linear SVM (Kritikaa),98.72,93.32,0.47,0.943
+model,CV F1,accuracy %,spam caught %,ham blocked %,MCC,FP,FN
+Multinomial NB,0.9541254844446334,98.43589743589743,91.74852652259332,0.5603066941905043,0.9300614217824361,19,42
+Logistic regression,0.9571131988947886,98.6923076923077,93.71316306483301,0.5603066941905043,0.9418534836050836,19,32
+Linear SVM,0.9607939431469212,98.43589743589743,89.78388998035363,0.26540843409023884,0.929699054277551,9,52

@@ -2,11 +2,11 @@ member,model,role,setting,tuned_value,cv_f1,cv_std,test_f1,test_mcc,fp,fn
 Charvi,Multinomial NB,main,"Main pipeline (NLTK + stop words + Porter), cleaned text",alpha = 0.05,0.9303,0.0279,0.9437,0.9368,4,9
 Charvi,Multinomial NB,nltk,"NLTK word_tokenize (group choice), light text",alpha = 0.05,0.9493,0.0196,0.9649,0.9612,0,8
 Charvi,Multinomial NB,q5,"Gensim simple_preprocess (my Q5), light text",alpha = 0.05,0.9483,0.0167,0.952,0.9464,2,9
-Sama,Logistic Regression,main,"Main pipeline (NLTK + stop words + Porter), cleaned text",C = 100,0.9462,0.0182,0.9655,0.9612,2,6
-Sama,Logistic Regression,nltk,"NLTK word_tokenize (group choice), light text",C = 10,0.9467,0.0183,0.9614,0.9565,3,6
-Sama,Logistic Regression,q5,"BPE subwords, vocabulary 1000 (my Q5), light text",C = 1,0.9524,0.0044,0.954,0.9479,7,4
-Sama,Logistic Regression,q5,"BPE subwords, vocabulary 2000 (my Q5), light text",C = 1,0.9509,0.0137,0.97,0.9662,2,5
-Sama,Logistic Regression,q5,"BPE subwords, vocabulary 4000 (my Q5), light text",C = 1,0.9541,0.0153,0.9655,0.9612,2,6
+Samaa,Logistic Regression,main,"Main pipeline (NLTK + stop words + Porter), cleaned text",C = 100,0.9462,0.0182,0.9655,0.9612,2,6
+Samaa,Logistic Regression,nltk,"NLTK word_tokenize (group choice), light text",C = 10,0.9467,0.0183,0.9614,0.9565,3,6
+Samaa,Logistic Regression,q5,"BPE subwords, vocabulary 1000 (my Q5), light text",C = 1,0.9524,0.0044,0.954,0.9479,7,4
+Samaa,Logistic Regression,q5,"BPE subwords, vocabulary 2000 (my Q5), light text",C = 1,0.9509,0.0137,0.97,0.9662,2,5
+Samaa,Logistic Regression,q5,"BPE subwords, vocabulary 4000 (my Q5), light text",C = 1,0.9541,0.0153,0.9655,0.9612,2,6
 Kritikaa,Linear SVM,main,"Main pipeline (NLTK + stop words + Porter), cleaned text",C = 25.13,0.9499,0.0193,0.9655,0.9612,2,6
 Kritikaa,Linear SVM,nltk,"NLTK word_tokenize (group choice), light text",C = 10.00,0.9462,0.0147,0.9652,0.9612,1,7
 Kritikaa,Linear SVM,q5,"TweetTokenizer (my Q5), light text",C = 10.00,0.9499,0.01,0.961,0.9563,2,7

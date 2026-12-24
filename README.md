@@ -1,72 +1,69 @@
 # SMS Spam Detection and Text Pre-processing in Python
 
 Group assignment for **CT107-3-3-TXSA Text Analytics and Sentiment Analysis** (Asia Pacific University).
-Group: Charvi, Sama, Kritikaa.
+Charvi, Samaa and Kritikaa · [Group 40 report](Assignment/Group%2040.docx)
 
-The project has two parts:
-
-- **Part A: text pre-processing.** Tokenisation, stop word and punctuation filtering, stemming, part-of-speech tagging, parse trees and bigram language models, using `re`, NLTK, spaCy and TextBlob on three small text files. Each member also implements and evaluates an alternative tokeniser (Q5).
-- **Part B: supervised text classification.** Detecting spam in the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,574 messages, 13.4% spam) with three tuned linear classifiers, one per member.
+- **[Part A](Assignment/Code/PartA)** uses `re`, NLTK, spaCy and TextBlob to explore tokenisation, filtering, stemming, tagging, parsing and bigram models. Each member also evaluates an alternative tokeniser.
+- **[Part B](Assignment/Code/PartB)** detects spam in the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,574 messages, 13.4% spam) with three tuned linear classifiers, one per member.
 
 ## Results at a glance
 
-Held-out test set: 1,012 messages, 118 spam. Spam is the positive class.
+The held-out test set contains 1,012 messages, including 118 spam messages. Spam is the positive class.
 
 | Model (owner) | CV F1 | Test F1 | MCC | Ham blocked | Spam missed |
 |---|---|---|---|---|---|
-| Multinomial Naive Bayes (Charvi) | 0.930 | 0.944 | 0.937 | 4 | 9 |
-| Logistic Regression (Sama) | 0.946 | 0.966 | 0.961 | 2 | 6 |
-| **Linear SVM (Kritikaa), selected** | **0.950** | 0.966 | 0.961 | 2 | 6 |
+| Multinomial Naive Bayes (Charvi) | 0.9303 | 0.9437 | 0.9368 | 4 | 9 |
+| Logistic Regression (Samaa) | 0.9462 | 0.9655 | 0.9612 | 2 | 6 |
+| **Linear SVM (Kritikaa), selected** | **0.9499** | 0.9655 | 0.9612 | 2 | 6 |
 
-The SVM was selected on cross-validation F1, chosen before the test set was used. On the test set it ties with Logistic Regression, and McNemar's test finds no significant difference between any pair of models. Under the original benchmark protocol (Almeida et al., 2013), all three models have a higher MCC than the models in that paper.
+## Reproduce the notebooks
 
-## Method
+Clone the repository and keep both parts under [Assignment/Code](Assignment/Code). From the repository root, use Python 3.12.10 and create a fresh environment. On macOS or Linux, run the following commands.
 
-1. **Cleaning** (Notebook 1). Remove exact duplicates (403), decode the corpus's masking tags, replace URLs, phone numbers, prices and other numbers with placeholder tokens, expand negations (`don't` to `do not`) and keep `no`/`not`/`nor`, tokenise with NLTK, remove stop words, apply the Porter stemmer. Then remove messages whose *cleaned* text duplicates an earlier one (112 more), so near-copies cannot fall into both training and test sets.
-2. **Split.** A single stratified 80/20 split (`random_state=42`). The test set is used once, for the final evaluation.
-3. **Features.** TF-IDF inside a scikit-learn `Pipeline`, so the vocabulary and IDF weights are learnt from the training folds only.
-4. **Models and tuning** (Notebooks 2 to 4). A default baseline for each model, then 5-fold stratified CV tuning with F1 as the score: `GridSearchCV` for Naive Bayes and Logistic Regression, `RandomizedSearchCV` (log-uniform C) for the SVM.
-5. **Evaluation** (Notebook 5). Accuracy, precision, recall, F1, MCC, false positive rate and PR-AUC, plus bootstrap confidence intervals, McNemar's test, learning curves, a re-run under the benchmark's protocol, and an error analysis of the messages every model misses.
-
-## Repository layout
-
-```
-Assignment/
-  TXSA_Group_Report.docx                   group report (draft)
-  Dataset/                                 dataset and its link (local only)
-  Code/
-    PartA/
-      TXSA_PartA_Group.ipynb                 Q1-Q4 (group)
-      TXSA_Q5_Charvi_Gensim.ipynb            Q5: Gensim simple_preprocess
-      TXSA_Q5_Sama_BPE_Subword.ipynb         Q5: Byte-Pair Encoding
-      TXSA_Q5_Kritikaa_TweetTokenizer.ipynb  Q5: NLTK TweetTokenizer
-      data/                                  Data_1.txt, Data_2.txt, Data_3.txt
-      figures/                               parse trees
-    PartB/
-      PartB_1_EDA_and_Preparation.ipynb      Q1: EDA, cleaning, split (group)
-      PartB_2_Model1_NaiveBayes_Charvi.ipynb
-      PartB_3_Model2_LogisticRegression_Sama.ipynb
-      PartB_4_Model3_LinearSVM_Kritikaa.ipynb
-      PartB_5_Model_Comparison.ipynb         Q2.3, Q4: comparison (group)
-      data/SMSSpamCollection.tsv
-      figures/                               plots used in the report
-      outputs/                               split, saved models, result files
-requirements.txt
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m spacy download en_core_web_sm
+python -m nltk.downloader punkt punkt_tab stopwords averaged_perceptron_tagger averaged_perceptron_tagger_eng brown
+python -m jupyter lab
 ```
 
-## How to run
+On Windows, use `py -3.12 -m venv .venv` and activate the environment with `.venv\Scripts\Activate.ps1` in PowerShell. The remaining Python commands are the same. The saved outputs use spaCy’s English model version 3.8.0. Internet access is needed to install packages and language resources. Choose the kernel for the environment above. Run each notebook from its own folder with a fresh kernel and execute its cells in order.
 
-1. Install Python 3.12 (the notebooks were run with 3.12.10), then:
-   ```
-   pip install -r requirements.txt
-   python -m spacy download en_core_web_sm
-   ```
-2. Open Jupyter or VS Code in `Assignment/Code/PartA` or `Assignment/Code/PartB` and run each notebook from top to bottom. NLTK data downloads on first run.
-3. In Part B, run Notebook 1 first: it writes `outputs/train.csv` and `outputs/test.csv`. Then run 2, 3 and 4 in any order, then 5, which loads the saved models.
-4. Keep the folder structure: Kritikaa's Q5 notebook reads `../PartB/data/SMSSpamCollection.tsv`.
+### Part A
 
-Every notebook is saved with its outputs, and the results are reproducible with `random_state=42`.
+1. `Assignment/Code/PartA/TXSA_PartA_Group.ipynb` covers Q1–Q4 with `Data_1.txt`, `Data_2.txt` and `Data_3.txt` from the supplied dataset.
+2. The three `TXSA_Q5_*.ipynb` notebooks cover Gensim (Charvi), BPE (Samaa) and TweetTokenizer (Kritikaa). They can run independently. The TweetTokenizer comparison also reads the Part B dataset, so the relative folder structure matters.
 
-## Data
+The manual bigram products are 1/27 and 1/405000. The latter counts nine possible successors, including the end marker.
 
-SMS Spam Collection v.1, Almeida, T. A., Gómez Hidalgo, J. M., & Yamakami, A. (2011), from the UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Part A uses the three text files supplied with the assignment brief.
+### Part B
+
+Open [Assignment/Code/PartB](Assignment/Code/PartB) and run the notebooks in this order.
+
+1. Run `PartB_1_EDA_and_Preparation.ipynb` to create the shared training and test files and the ordered full corpus.
+2. Run `PartB_2_Model1_NaiveBayes_Charvi.ipynb`, `PartB_3_Model2_LogisticRegression_Samaa.ipynb` and `PartB_4_Model3_LinearSVM_Kritikaa.ipynb`. Each builds one model and its exploratory variants.
+3. Run `PartB_5_Model_Comparison.ipynb` last. It loads the locally generated models and data. Regenerate the three model files locally with steps 1 and 2 before rerunning the comparison.
+
+The notebooks create `figures` and `outputs` as needed. Under `Assignment/Code/PartB/outputs`, the CSV and JSON summaries make the reported results easy to inspect. Reruns replace generated results. Search times vary by machine and the last digits of floating-point scores may vary.
+
+## Interpretation
+
+We removed 403 exact duplicates and 112 messages that repeated a non-empty cleaned text. A stratified split with `random_state=42` left 4,047 training and 1,012 test messages. Each pipeline fits TF-IDF on its training folds. Naive Bayes and logistic regression use grid search, and the linear SVM uses randomised search.
+
+The tuned linear SVM leads the three primary pipelines on five-fold validation F1 (0.9499). It ties logistic regression at test F1 of 0.9655. Both block two genuine messages and miss six spam messages. The paired McNemar tests found no significant differences after Holm correction. The exploratory comparisons use the same test messages. They require independent confirmation.
+
+Notebook 5, Section 7 performs a separate historical comparison. It retains the original order and duplicates, and repeats tuning on the first 1,674 rows only. On the remaining 3,900, logistic regression leads on MCC (0.9419), while the SVM has the fewest false alarms (nine). The [historical comparison table](Assignment/Code/PartB/outputs/fair_comparison_almeida_protocol.csv) reports this split. Existing preprocessing choices and 206 test messages repeated in training limit the comparison.
+
+### Additional checks
+
+- `price_pattern_check.csv` compares the raw currency or price flag with the token produced by cleaning.
+- `excluded_cases.csv` reports the number and classification outcomes of test messages removed in the similarity check. The primary scores still use all 1,012 messages.
+- `svm_cost_sensitivity.csv` compares baseline and tuned SVM errors when one missed spam costs one unit. A false alarm costing two units produces a tie. These are illustrative costs.
+
+## Data and attribution
+
+The three Part A inputs come from the module’s Part A dataset. The unmodified Part B file is `Assignment/Code/PartB/data/SMSSpamCollection.tsv`. Almeida, T., & Gómez Hidalgo, J. M. (2011). [SMS Spam Collection](https://doi.org/10.24432/C5CC84). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The notebooks document changes made when generating derived data.
+
+See the [group report](Assignment/Group%2040.docx) for the full bibliography, including [Almeida et al. (2013)](https://dergipark.org.tr/tr/download/article-file/147938) and [Roy et al. (2020)](https://doi.org/10.1016/j.future.2019.09.001).

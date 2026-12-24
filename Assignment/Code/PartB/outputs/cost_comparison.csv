@@ -1,0 +1,8 @@
+model,setting,FP,FN,cost
+Multinomial NB (Charvi),baseline,0,25,25
+Multinomial NB (Charvi),tuned,4,9,29
+Logistic Regression (Samaa),baseline,3,25,40
+Logistic Regression (Samaa),tuned,2,6,16
+Linear SVM (Kritikaa),baseline,0,10,10
+Linear SVM (Kritikaa),tuned,2,6,16
+Logistic regression,CV cost threshold,0,11,11

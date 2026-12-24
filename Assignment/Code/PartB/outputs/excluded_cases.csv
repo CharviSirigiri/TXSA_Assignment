@@ -1,0 +1,4 @@
+Model,Excluded,Correct,Errors
+Multinomial NB (Charvi),47,47,0
+Logistic Regression (Samaa),47,47,0
+Linear SVM (Kritikaa),47,47,0

@@ -1,0 +1,5 @@
+FP cost,Baseline SVM,Tuned SVM
+1,10,8
+2,10,10
+5,10,16
+10,10,26

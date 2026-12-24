@@ -1,0 +1,33 @@
+{
+  "Multinomial NB": {
+    "clf__alpha": 0.1,
+    "clf__fit_prior": true,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ],
+    "tfidf__sublinear_tf": true
+  },
+  "Logistic regression": {
+    "clf__C": 100,
+    "clf__class_weight": "balanced",
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ],
+    "tfidf__sublinear_tf": false
+  },
+  "Linear SVM": {
+    "clf__C": 2.342384984711291,
+    "clf__class_weight": null,
+    "clf__loss": "hinge",
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ],
+    "tfidf__sublinear_tf": false
+  }
+}

@@ -1,6 +1,6 @@
 {
   "model": "Logistic Regression",
-  "owner": "Sama",
+  "owner": "Samaa",
   "search": "GridSearchCV",
   "baseline": {
     "accuracy": 0.9723320158102767,
@@ -9,7 +9,7 @@
     "f1": 0.8691588785046729,
     "mcc": 0.8595561947460273,
     "roc_auc": 0.9894304781405225,
-    "pr_auc": 0.9657363372110713,
+    "average_precision": 0.9657363372110713,
     "false_positive_rate": 0.003355704697986577,
     "tn": 891,
     "fp": 3,
@@ -23,7 +23,7 @@
     "f1": 0.9655172413793104,
     "mcc": 0.9612367169090149,
     "roc_auc": 0.9913358358927692,
-    "pr_auc": 0.9778417656959022,
+    "average_precision": 0.9778417656959022,
     "false_positive_rate": 0.0022371364653243847,
     "tn": 892,
     "fp": 2,
@@ -45,5 +45,5 @@
     "std_val_f1": 0.018178858871208747
   },
   "n_candidates": 64,
-  "search_time_s": 9.935639800001809
+  "search_time_s": 4.763547125000514
 }

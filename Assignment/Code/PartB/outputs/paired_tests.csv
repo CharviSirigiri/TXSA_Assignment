@@ -1,0 +1,4 @@
+first model,second model,only first right,only second right,p (exact),p (Holm),significant at 0.05
+Multinomial NB (Charvi),Logistic Regression (Samaa),2,7,0.1796875,0.5390625,False
+Multinomial NB (Charvi),Linear SVM (Kritikaa),3,8,0.2265625,0.5390625,False
+Logistic Regression (Samaa),Linear SVM (Kritikaa),2,2,1.0,1.0,False

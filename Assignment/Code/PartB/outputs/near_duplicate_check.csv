@@ -1,7 +1,7 @@
 model,test set,messages,spam,F1,MCC,recall,FP,FN
 Multinomial NB (Charvi),all test messages,1012,118,0.9437,0.9368,0.9237,4,9
 Multinomial NB (Charvi),without near-duplicates,965,78,0.9139,0.9072,0.8846,4,9
-Logistic Regression (Sama),all test messages,1012,118,0.9655,0.9612,0.9492,2,6
-Logistic Regression (Sama),without near-duplicates,965,78,0.9474,0.9433,0.9231,2,6
+Logistic Regression (Samaa),all test messages,1012,118,0.9655,0.9612,0.9492,2,6
+Logistic Regression (Samaa),without near-duplicates,965,78,0.9474,0.9433,0.9231,2,6
 Linear SVM (Kritikaa),all test messages,1012,118,0.9655,0.9612,0.9492,2,6
 Linear SVM (Kritikaa),without near-duplicates,965,78,0.9474,0.9433,0.9231,2,6
