@@ -1,7 +1,7 @@
 # SMS Spam Detection and Text Pre-processing in Python
 
 Group assignment for **CT107-3-3-TXSA Text Analytics and Sentiment Analysis** (Asia Pacific University).
-Charvi, Samaa and Kritikaa · [Group 40 report](Assignment/Group%2040.docx)
+Charvi, Samaa and Kritikaa · Group 40
 
 - **[Part A](Assignment/Code/PartA)** uses `re`, NLTK, spaCy and TextBlob to explore tokenisation, filtering, stemming, tagging, parsing and bigram models. Each member also evaluates an alternative tokeniser.
 - **[Part B](Assignment/Code/PartB)** detects spam in the [SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (5,574 messages, 13.4% spam) with three tuned linear classifiers, one per member.
@@ -66,4 +66,4 @@ Notebook 5, Section 7 performs a separate historical comparison. It retains the 
 
 The three Part A inputs come from the module’s Part A dataset. The unmodified Part B file is `Assignment/Code/PartB/data/SMSSpamCollection.tsv`. Almeida, T., & Gómez Hidalgo, J. M. (2011). [SMS Spam Collection](https://doi.org/10.24432/C5CC84). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The notebooks document changes made when generating derived data.
 
-See the [group report](Assignment/Group%2040.docx) for the full bibliography, including [Almeida et al. (2013)](https://dergipark.org.tr/tr/download/article-file/147938) and [Roy et al. (2020)](https://doi.org/10.1016/j.future.2019.09.001).
+See the group report (submitted separately) for the full bibliography, including [Almeida et al. (2013)](https://dergipark.org.tr/tr/download/article-file/147938) and [Roy et al. (2020)](https://doi.org/10.1016/j.future.2019.09.001).
